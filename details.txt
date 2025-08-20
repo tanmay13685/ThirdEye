@@ -1,0 +1,128 @@
+1. Flask (flask==3.0.2)
+Purpose: Web framework for building all Python applications
+Used For:
+
+Creating web servers for all 3 projects (ThirdEye, Facemaker, Live CCTV)
+
+Handling HTTP requests/routes
+
+Rendering HTML templates
+
+Session management in ThirdEye
+
+2. Face Recognition (face-recognition==1.3.0)
+Purpose: Core facial recognition functionality
+Used For (in ThirdEye):
+
+Face detection and comparison
+
+Creating face encodings
+
+Matching criminal faces with uploaded images
+
+Powering the main identification feature
+
+3. dlib (dlib==19.24.2)
+Purpose: Machine learning toolkit (dependency for face-recognition)
+Used For:
+
+Face detection (HOG-based detector)
+
+Facial landmark detection
+
+Creating face encodings
+
+Powering the face recognition algorithms
+
+4. OpenCV (opencv-python==4.9.0.80)
+Purpose: Computer vision processing
+Used For (in Live CCTV):
+
+Real-time video stream handling
+
+Image processing/frame manipulation
+
+Color space conversions (BGR ↔ RGB)
+
+Drawing bounding boxes/text overlays
+
+5. PyGame (pygame==2.6.1)
+Purpose: Multimedia library for audio handling
+Used For (in Live CCTV):
+
+Playing alert sounds when criminals are detected
+
+Audio feedback system
+
+Sound file management
+
+6. NumPy (numpy==1.26.4)
+Purpose: Numerical computing library
+Used For:
+
+Handling image data as arrays
+
+Matrix operations for face encodings
+
+Mathematical calculations in face recognition
+
+Video frame processing in OpenCV
+
+7. psutil (psutil==5.9.8)
+Purpose: Process and system monitoring
+Used For (in Dashboard):
+
+Managing subprocesses
+
+Killing existing processes on ports
+
+System resource monitoring
+
+Ensuring clean restarts
+
+8. pywin32 (pywin32==306)
+Purpose: Windows-specific system extensions
+Used For:
+
+Windows process management
+
+Handling Windows service integrations
+
+Accessing Windows API for process control
+
+Required for proper subprocess management on Windows
+
+9. Werkzeug (werkzeug==3.0.1)
+Purpose: WSGI web application library (Flask dependency)
+Used For:
+
+HTTP request handling
+
+URL routing
+
+Debugging tools
+
+Security middleware
+
+10. python-multipart (python-multipart==0.0.9)
+Purpose: Form data parsing
+Used For:
+
+Handling file uploads
+
+Parsing multipart/form-data
+
+Image upload processing in ThirdEye
+
+Criminal record creation with images
+
+
+pip install -r requirements.txt
+pip install dlib-19.19.0-cp38-cp38-win_amd64.whl
+pip install dlib-19.22.99-cp310-cp310-win_amd64.whl
+python dashboard/app.py
+# Install Python 3.8 compatible wheel
+pip install dlib-19.19.0-cp38-cp38-win_amd64.whl
+
+# Verify installation
+python -c "import dlib; print(f'Dlib {dlib.__version__} installed for Python 3.8')"
